@@ -1,0 +1,24 @@
+{
+  "name": "yukti-ai",
+  "version": "1.0.0",
+  "description": "CAMPUS INNOVATION -Skill-swap and team finder: Students list what they know and what they want to learn, then get matched for projects, hackathons or peer tutoring.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kairasingh9905-ux/YUKTI-AI.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kairasingh9905-ux/YUKTI-AI/issues"
+  },
+  "homepage": "https://github.com/kairasingh9905-ux/YUKTI-AI#readme",
+  "devDependencies": {
+    "supabase": "^3.8.0"
+  }
+}
